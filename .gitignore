@@ -1,0 +1,17 @@
+# Dependencies (this project has none, but keep the rule)
+node_modules/
+
+# Runtime data — created from seed data on first run
+backend/data/db.json
+
+# Environment
+.env
+
+# Logs
+*.log
+npm-debug.log*
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
